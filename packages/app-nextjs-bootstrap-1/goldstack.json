@@ -11,10 +11,10 @@
       "awsRegion": "us-west-2",
       "configuration": {
         "hostedZoneDomain": "dev.goldstack.party",
-        "websiteDomain": "nextjsbootstrap-1796678780523.tests.dev.goldstack.party",
+        "websiteDomain": "nextjsbootstrap-1796718939879.tests.dev.goldstack.party",
         "defaultCacheDuration": 10
       },
-      "tfStateKey": "app-nextjs-bootstrap-1-prod-47c36b3de7ac256d83b6.tfstate"
+      "tfStateKey": "app-nextjs-bootstrap-1-prod-6a318675c0f392be93fb.tfstate"
     }
   ]
 }
