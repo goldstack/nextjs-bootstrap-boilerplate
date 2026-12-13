@@ -1383,66 +1383,66 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/infra-aws@npm:0.4.83":
-  version: 0.4.83
-  resolution: "@goldstack/infra-aws@npm:0.4.83"
+"@goldstack/infra-aws@npm:0.4.84":
+  version: 0.4.84
+  resolution: "@goldstack/infra-aws@npm:0.4.84"
   dependencies:
     "@aws-sdk/client-sts": "npm:^3.1175.0"
     "@aws-sdk/credential-providers": "npm:^3.1175.0"
     "@aws-sdk/types": "npm:^3.975.1"
-    "@goldstack/infra": "npm:0.4.53"
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-package": "npm:0.4.55"
-    "@goldstack/utils-sh": "npm:0.5.51"
+    "@goldstack/infra": "npm:0.4.54"
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-package": "npm:0.4.56"
+    "@goldstack/utils-sh": "npm:0.5.52"
     axios: "npm:^1.20.0"
     handlebars: "npm:4.7.10"
-  checksum: 10/5c1ac55a5ecef6ef3e8fee95ff76c52e90e92573bb68c85a8e51dda5a3f3148eac05f682225f29b2e5e97d01b5af3433d1f4e6ee87d76db2977da044c8be2f4d
+  checksum: 10/60479f2a3c89cd25a960dc251cfbc00c0bf8ed7cef578caffd019054e544855accdb5749f365a70f8afd6a98bc79e4cb70601ec412c2267b766bac0bd87402b5
   languageName: node
   linkType: hard
 
-"@goldstack/infra@npm:0.4.53":
-  version: 0.4.53
-  resolution: "@goldstack/infra@npm:0.4.53"
+"@goldstack/infra@npm:0.4.54":
+  version: 0.4.54
+  resolution: "@goldstack/infra@npm:0.4.54"
   dependencies:
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-sh": "npm:0.5.51"
-  checksum: 10/40bf875af1d27e4211a91932579675cc2c77f1a5e8403d5c4c7e4fa979c5d3ab24c6fac7ad808f1c52bcc208b8bc624a130a14848f3e795423bccb0845b9d923
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-sh": "npm:0.5.52"
+  checksum: 10/fbf61b6a89aacb235934ea63d19f9543bb915cdab7d684a53c907fdf0fe86904e89e4bc977e8b902658fd44fe822081828769dc5e5ca709c50abd94e13f56bc7
   languageName: node
   linkType: hard
 
-"@goldstack/nodemonx@npm:0.4.53":
-  version: 0.4.53
-  resolution: "@goldstack/nodemonx@npm:0.4.53"
+"@goldstack/nodemonx@npm:0.4.54":
+  version: 0.4.54
+  resolution: "@goldstack/nodemonx@npm:0.4.54"
   dependencies:
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-sh": "npm:0.5.51"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-sh": "npm:0.5.52"
     minimatch: "npm:^11.0.10"
     node-watch: "npm:^0.6.4"
   bin:
     nodemonx: ./bin/utils-nodemonx
-  checksum: 10/e9cc6c55d4905f762b9f3dbcc4e4ad0dfba9ffff171bc6c40c4918833133c7e37f1a0cb0ad4458019a009e44e58ceaa8b06c9a629ecff178ee2e7c3cb720181c
+  checksum: 10/fd62d184e5e862709e30b7b99e1f81e069a9db58d4d0da6a50a5f2578d09e5075fc745aab10aa4a28161a51d9c6984191e00858ad451f67f80afd5476ad38bec
   languageName: node
   linkType: hard
 
-"@goldstack/template-nextjs@npm:0.5.132":
-  version: 0.5.132
-  resolution: "@goldstack/template-nextjs@npm:0.5.132"
+"@goldstack/template-nextjs@npm:0.5.133":
+  version: 0.5.133
+  resolution: "@goldstack/template-nextjs@npm:0.5.133"
   dependencies:
-    "@goldstack/infra": "npm:0.4.53"
-    "@goldstack/infra-aws": "npm:0.4.83"
-    "@goldstack/template-static-website-aws": "npm:0.5.117"
-    "@goldstack/utils-aws-cli": "npm:0.4.85"
-    "@goldstack/utils-aws-lambda": "npm:0.3.98"
-    "@goldstack/utils-cli": "npm:0.3.40"
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-package": "npm:0.4.55"
-    "@goldstack/utils-package-config": "npm:0.4.55"
-    "@goldstack/utils-sh": "npm:0.5.51"
-    "@goldstack/utils-template": "npm:0.4.54"
-    "@goldstack/utils-terraform": "npm:0.4.105"
+    "@goldstack/infra": "npm:0.4.54"
+    "@goldstack/infra-aws": "npm:0.4.84"
+    "@goldstack/template-static-website-aws": "npm:0.5.118"
+    "@goldstack/utils-aws-cli": "npm:0.4.86"
+    "@goldstack/utils-aws-lambda": "npm:0.3.99"
+    "@goldstack/utils-cli": "npm:0.3.41"
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-package": "npm:0.4.56"
+    "@goldstack/utils-package-config": "npm:0.4.56"
+    "@goldstack/utils-sh": "npm:0.5.52"
+    "@goldstack/utils-template": "npm:0.4.55"
+    "@goldstack/utils-terraform": "npm:0.4.106"
     esbuild: "npm:^0.25.6"
     glob: "npm:^14.0.8"
     source-map-support: "npm:^0.5.21"
@@ -1450,150 +1450,150 @@ __metadata:
   bin:
     template: ./bin/template
     template-nextjs: ./bin/template
-  checksum: 10/e53b60c1d0a14caf6458b64bada751284b56a1f30049bef8d1b050a706c91fdffdea4734bf7d5d357943940fe4cb61b3f8a8b6b96dc77c5e3b6517f1bf41ea2f
+  checksum: 10/34a8f63b54c882d4e9d7a95ebb2859d673f68ee44048383c4abb49ac87ceaede941e921cc45e3c8fc94eced96ced0558eed7aa450c641c9b425833f506ed06ea
   languageName: node
   linkType: hard
 
-"@goldstack/template-static-website-aws@npm:0.5.117":
-  version: 0.5.117
-  resolution: "@goldstack/template-static-website-aws@npm:0.5.117"
+"@goldstack/template-static-website-aws@npm:0.5.118":
+  version: 0.5.118
+  resolution: "@goldstack/template-static-website-aws@npm:0.5.118"
   dependencies:
-    "@goldstack/infra": "npm:0.4.53"
-    "@goldstack/infra-aws": "npm:0.4.83"
-    "@goldstack/utils-aws-cli": "npm:0.4.85"
-    "@goldstack/utils-cli": "npm:0.3.40"
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-package": "npm:0.4.55"
-    "@goldstack/utils-package-config": "npm:0.4.55"
-    "@goldstack/utils-s3-deployment": "npm:0.5.88"
-    "@goldstack/utils-sh": "npm:0.5.51"
-    "@goldstack/utils-template": "npm:0.4.54"
-    "@goldstack/utils-terraform": "npm:0.4.105"
-    "@goldstack/utils-terraform-aws": "npm:0.4.110"
+    "@goldstack/infra": "npm:0.4.54"
+    "@goldstack/infra-aws": "npm:0.4.84"
+    "@goldstack/utils-aws-cli": "npm:0.4.86"
+    "@goldstack/utils-cli": "npm:0.3.41"
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-package": "npm:0.4.56"
+    "@goldstack/utils-package-config": "npm:0.4.56"
+    "@goldstack/utils-s3-deployment": "npm:0.5.89"
+    "@goldstack/utils-sh": "npm:0.5.52"
+    "@goldstack/utils-template": "npm:0.4.55"
+    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform-aws": "npm:0.4.111"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-static-website-aws: ./bin/template
-  checksum: 10/7b6950089e814349f8bf8fdf3c5a2b3bae706584f86b1bab1bd6f5733ff02b0a7faa5e6f83d12c6f7a88f256d9ffb44533aea2ad3deb07f879c0326d63e70a6c
+  checksum: 10/5b432f745c613d82e2b96cdbe279b1e43382967a31a4b4bde0ddf5cda3d7633c2293ece6a74d47cf7b6a15f5e21fad5e238fde64062c83942e8b534c0f432144
   languageName: node
   linkType: hard
 
-"@goldstack/utils-aws-cli@npm:0.4.85":
-  version: 0.4.85
-  resolution: "@goldstack/utils-aws-cli@npm:0.4.85"
+"@goldstack/utils-aws-cli@npm:0.4.86":
+  version: 0.4.86
+  resolution: "@goldstack/utils-aws-cli@npm:0.4.86"
   dependencies:
     "@aws-sdk/types": "npm:^3.975.1"
-    "@goldstack/infra-aws": "npm:0.4.83"
-    "@goldstack/utils-docker": "npm:0.4.53"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-sh": "npm:0.5.51"
-  checksum: 10/9f6316e06e2aa2af1f2218f6ae3f04e2747b6c69f18d2a8795e6b4d6cd12fc9a579f8d24d5fab618025cd534cff0b4c58d3fcb438e15ae4b7af4010096241027
+    "@goldstack/infra-aws": "npm:0.4.84"
+    "@goldstack/utils-docker": "npm:0.4.54"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-sh": "npm:0.5.52"
+  checksum: 10/ea19ecc606d4e1c8a523044d67fc5deb9197f9306c098e00b1203ce1ae31dac69decc58a2495a310cbdee7dcc8a43826849fb815a6f634ff08093756a9ae9611
   languageName: node
   linkType: hard
 
-"@goldstack/utils-aws-lambda@npm:0.3.98":
-  version: 0.3.98
-  resolution: "@goldstack/utils-aws-lambda@npm:0.3.98"
+"@goldstack/utils-aws-lambda@npm:0.3.99":
+  version: 0.3.99
+  resolution: "@goldstack/utils-aws-lambda@npm:0.3.99"
   dependencies:
     "@aws-sdk/client-lambda": "npm:^3.1175.0"
     "@aws-sdk/types": "npm:^3.975.1"
-    "@goldstack/infra-aws": "npm:0.4.83"
-    "@goldstack/utils-aws-cli": "npm:0.4.85"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-sh": "npm:0.5.51"
+    "@goldstack/infra-aws": "npm:0.4.84"
+    "@goldstack/utils-aws-cli": "npm:0.4.86"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-sh": "npm:0.5.52"
     "@yarnpkg/esbuild-plugin-pnp": "npm:^3.0.0-rc.15"
     archiver: "npm:^5.3.1"
     esbuild: "npm:^0.25.6"
-    esbuild-ssr-css-modules-plugin: "npm:0.1.37"
-  checksum: 10/4928381d41cffc0ddbeed2f71d0a30849c12466ce0f362199c614b3a3d497ec6cbea913bbac2c0d3fd1123cc2ac1712e06887a343de758d6f8da121899532887
+    esbuild-ssr-css-modules-plugin: "npm:0.1.38"
+  checksum: 10/453326f674d7fa1fbd11538a42dbcc3d74546240e6b39a0326f2a67be4c2ec5ce39434e09e4a57d1a17e87a8fa750e9061f19c777f60f7d1df0118e1bd1e6e06
   languageName: node
   linkType: hard
 
-"@goldstack/utils-cli@npm:0.3.40":
-  version: 0.3.40
-  resolution: "@goldstack/utils-cli@npm:0.3.40"
+"@goldstack/utils-cli@npm:0.3.41":
+  version: 0.3.41
+  resolution: "@goldstack/utils-cli@npm:0.3.41"
   dependencies:
     pino: "npm:^9.4.0"
     pino-pretty: "npm:^11.2.2"
-  checksum: 10/154a624660200cc0e4f9086ac93ca6aef00b2e08130426789b708f7eaa59b383cedece7160c1ec836a01e4a910aecec8b488101c7c5a8c0e0bb16b3056401b9f
+  checksum: 10/82521b514bf4d6cec66cd71374ecc3988c68a94720dc4aef0160adac77b9025029ec199939b71cabcbdba8a76910365503b24a37bfddf58289cb27eac0e126ff
   languageName: node
   linkType: hard
 
-"@goldstack/utils-config@npm:0.4.53":
-  version: 0.4.53
-  resolution: "@goldstack/utils-config@npm:0.4.53"
+"@goldstack/utils-config@npm:0.4.54":
+  version: 0.4.54
+  resolution: "@goldstack/utils-config@npm:0.4.54"
   dependencies:
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-sh": "npm:0.5.51"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-sh": "npm:0.5.52"
     ajv: "npm:^6.12.2"
     handlebars: "npm:4.7.10"
-  checksum: 10/5462a009bdd06c0ec20989077f0ad259771a8de9de99474bacb990784d2b72cc664126ac7cada801742df597e9ceead6417dfcab3d7097ab43146ccf4133fdf1
+  checksum: 10/b2858b0b31e6478a3ddbde52eeccff463793e8c666133b231350a0113b99765fefc814cae76cd26980d2508c1720ab024e271bab896c34a5663efad0f7acdbb5
   languageName: node
   linkType: hard
 
-"@goldstack/utils-docker@npm:0.4.53":
-  version: 0.4.53
-  resolution: "@goldstack/utils-docker@npm:0.4.53"
+"@goldstack/utils-docker@npm:0.4.54":
+  version: 0.4.54
+  resolution: "@goldstack/utils-docker@npm:0.4.54"
   dependencies:
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-sh": "npm:0.5.51"
-  checksum: 10/b5fd2847bbe8f868e5e698232e7a254ccc286eb90c2892521b1db9f20d9e1c6a81d41a85d7caba1a15f09c0801183d944ec2a4f752d935414fe3d12f931c4ebb
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-sh": "npm:0.5.52"
+  checksum: 10/f8d2c5f7c786754815ac0fb9b441eac7fed9721815894a8637c7ca46af84689c8be4a13ef63a8470573d27f8bd678a5044ef6b8856c7f4ce577808b403149010
   languageName: node
   linkType: hard
 
-"@goldstack/utils-log@npm:0.3.43":
-  version: 0.3.43
-  resolution: "@goldstack/utils-log@npm:0.3.43"
+"@goldstack/utils-log@npm:0.3.44":
+  version: 0.3.44
+  resolution: "@goldstack/utils-log@npm:0.3.44"
   dependencies:
-    "@goldstack/utils-cli": "npm:0.3.40"
-  checksum: 10/9e0d124605860bc15fe210e498dd249c9efe767c984adf8ca0823be9fe612f21fade9821cfd109b083b4a71caf0c8dbe623e297f54745ba9134fdb8098695cd3
+    "@goldstack/utils-cli": "npm:0.3.41"
+  checksum: 10/f25ce4295d9231432345ac2caa2c9d282332b8f7075ea25236abde53e255852cdfa566fbe34de12841c9916eb0c4577ab457e5a02d894cdd075aeab9ff5f4b0e
   languageName: node
   linkType: hard
 
-"@goldstack/utils-package-config@npm:0.4.55":
-  version: 0.4.55
-  resolution: "@goldstack/utils-package-config@npm:0.4.55"
+"@goldstack/utils-package-config@npm:0.4.56":
+  version: 0.4.56
+  resolution: "@goldstack/utils-package-config@npm:0.4.56"
   dependencies:
-    "@goldstack/infra": "npm:0.4.53"
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-package": "npm:0.4.55"
-    "@goldstack/utils-sh": "npm:0.5.51"
-  checksum: 10/491068ee115317fdc1ed6826906a1845c532dace6da633a934f5c400559abe62818846ada720aeeac3906450c0a41caa5b0c8212ad970944180cd988808380c8
+    "@goldstack/infra": "npm:0.4.54"
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-package": "npm:0.4.56"
+    "@goldstack/utils-sh": "npm:0.5.52"
+  checksum: 10/ac26cf2973c191ba41ec30c8544952cf783871d3af5215b5c7350501977b9b2e973a51d98b86520975d1fc3f831c3d88db3af830b3f4285d866911dadc6b24d5
   languageName: node
   linkType: hard
 
-"@goldstack/utils-package@npm:0.4.55":
-  version: 0.4.55
-  resolution: "@goldstack/utils-package@npm:0.4.55"
+"@goldstack/utils-package@npm:0.4.56":
+  version: 0.4.56
+  resolution: "@goldstack/utils-package@npm:0.4.56"
   dependencies:
-    "@goldstack/infra": "npm:0.4.53"
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-sh": "npm:0.5.51"
+    "@goldstack/infra": "npm:0.4.54"
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-sh": "npm:0.5.52"
     yargs: "npm:^17"
-  checksum: 10/1624111fb65cecd4829dcea7033f6f9e58b6fa12f2ce3e6ca5b6d6af71b2a1af1fb44f55fa10ce37aed4e25e9aa2d8582a5e7c260a4081370a427093fd1ce8ca
+  checksum: 10/3aff01be515c1a1b627b14ba30abd0e5986e3bfdb7f49020c27d89d1e7d072c5cb9fe0aca34b187648f1027a1bfe72501f77be30e106619f6a912f69dea8870e
   languageName: node
   linkType: hard
 
-"@goldstack/utils-s3-deployment@npm:0.5.88":
-  version: 0.5.88
-  resolution: "@goldstack/utils-s3-deployment@npm:0.5.88"
+"@goldstack/utils-s3-deployment@npm:0.5.89":
+  version: 0.5.89
+  resolution: "@goldstack/utils-s3-deployment@npm:0.5.89"
   dependencies:
-    "@goldstack/infra-aws": "npm:0.4.83"
-    "@goldstack/utils-aws-cli": "npm:0.4.85"
-    "@goldstack/utils-cli": "npm:0.3.40"
-    "@goldstack/utils-docker": "npm:0.4.53"
-    "@goldstack/utils-sh": "npm:0.5.51"
-  checksum: 10/2d77b887fd1fff4cecc6b8c1f6e22e18bbaf6a8c9bfcf98b29860da0ccac75033262a5f3c37a33bbef76635ba7f1b03832a669d99e63402c5329168d04448ad6
+    "@goldstack/infra-aws": "npm:0.4.84"
+    "@goldstack/utils-aws-cli": "npm:0.4.86"
+    "@goldstack/utils-cli": "npm:0.3.41"
+    "@goldstack/utils-docker": "npm:0.4.54"
+    "@goldstack/utils-sh": "npm:0.5.52"
+  checksum: 10/8635debe7bc01e82b9ac7a62123dd7998529b5d88e8b170ce26146c7820d7b54c1315663df1cb7fc4a641ffb1dcee4371af8e9a0d6ee32fe937ae5e832c40f96
   languageName: node
   linkType: hard
 
-"@goldstack/utils-sh@npm:0.5.51":
-  version: 0.5.51
-  resolution: "@goldstack/utils-sh@npm:0.5.51"
+"@goldstack/utils-sh@npm:0.5.52":
+  version: 0.5.52
+  resolution: "@goldstack/utils-sh@npm:0.5.52"
   dependencies:
-    "@goldstack/utils-log": "npm:0.3.43"
+    "@goldstack/utils-log": "npm:0.3.44"
     archiver: "npm:^5.3.1"
     cross-spawn: "npm:^7.1.2"
     fs-extra: "npm:^11.2.0"
@@ -1601,66 +1601,66 @@ __metadata:
     rimraf: "npm:^6.1.2"
     which: "npm:^2.0.2"
     yauzl: "npm:^2.10.0"
-  checksum: 10/121d2827e8910bba0b1992fc5a999ed5c420032d4a7c1d291d75db892dddeb70c2e2b352b4acf82edd549a6bd225d66daa5417757065563213d1592b0bccb7be
+  checksum: 10/27f94dd58355bbd8374917cab0532abd21429c4011efba983fbcade2ee06af5bb89258c3f327f92cac56813fd00e7ea77918f6055b45fc18d1fc25b520611ea8
   languageName: node
   linkType: hard
 
-"@goldstack/utils-template@npm:0.4.54":
-  version: 0.4.54
-  resolution: "@goldstack/utils-template@npm:0.4.54"
+"@goldstack/utils-template@npm:0.4.55":
+  version: 0.4.55
+  resolution: "@goldstack/utils-template@npm:0.4.55"
   dependencies:
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-sh": "npm:0.5.51"
-  checksum: 10/e16c3c94b13aeaae362b3701fe7aa39ad8abd8e3d4631d4f526443dba89122138f30933ed74d66973062f3a3d514a19a0bc5352dca5e2b7a49dba7bbab4cb7ca
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-sh": "npm:0.5.52"
+  checksum: 10/99d96c2362683ac21203a25a94ae72219d30277ddfa2494b61de5ee7bb2a4bae928d37037f025af6cfb8ff386d8a14182b627c3733557b2181a01428f6f24713
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.110":
-  version: 0.4.110
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.110"
+"@goldstack/utils-terraform-aws@npm:0.4.111":
+  version: 0.4.111
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
     "@aws-sdk/types": "npm:^3.975.1"
-    "@goldstack/infra-aws": "npm:0.4.83"
-    "@goldstack/utils-cli": "npm:0.3.40"
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-package": "npm:0.4.55"
-    "@goldstack/utils-sh": "npm:0.5.51"
-    "@goldstack/utils-terraform": "npm:0.4.105"
-  checksum: 10/c55266a0028fe2df83634959dbe25702e7d055140a42f9280d18965df76bd42831ef3826514246ab254230c8a44a4746651aaa54260e57f5424619aeb703dfdd
+    "@goldstack/infra-aws": "npm:0.4.84"
+    "@goldstack/utils-cli": "npm:0.3.41"
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-package": "npm:0.4.56"
+    "@goldstack/utils-sh": "npm:0.5.52"
+    "@goldstack/utils-terraform": "npm:0.4.106"
+  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.105":
-  version: 0.4.105
-  resolution: "@goldstack/utils-terraform@npm:0.4.105"
+"@goldstack/utils-terraform@npm:0.4.106":
+  version: 0.4.106
+  resolution: "@goldstack/utils-terraform@npm:0.4.106"
   dependencies:
-    "@goldstack/infra": "npm:0.4.53"
-    "@goldstack/infra-aws": "npm:0.4.83"
-    "@goldstack/utils-config": "npm:0.4.53"
-    "@goldstack/utils-docker": "npm:0.4.53"
-    "@goldstack/utils-log": "npm:0.3.43"
-    "@goldstack/utils-package": "npm:0.4.55"
-    "@goldstack/utils-sh": "npm:0.5.51"
+    "@goldstack/infra": "npm:0.4.54"
+    "@goldstack/infra-aws": "npm:0.4.84"
+    "@goldstack/utils-config": "npm:0.4.54"
+    "@goldstack/utils-docker": "npm:0.4.54"
+    "@goldstack/utils-log": "npm:0.3.44"
+    "@goldstack/utils-package": "npm:0.4.56"
+    "@goldstack/utils-sh": "npm:0.5.52"
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/98c32074bcf77b66f5f4cd4389baa516866b8458ab41d73d414e5e5a2a62d9776db61f52efa2febcfbaf41aa0d28af0cb05229ad20da9d3437db4b2b868c22f6
+  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
   languageName: node
   linkType: hard
 
-"@goldstack/utils-typescript-references@npm:0.3.39":
-  version: 0.3.39
-  resolution: "@goldstack/utils-typescript-references@npm:0.3.39"
+"@goldstack/utils-typescript-references@npm:0.3.40":
+  version: 0.3.40
+  resolution: "@goldstack/utils-typescript-references@npm:0.3.40"
   dependencies:
-    "@goldstack/utils-log": "npm:0.3.43"
+    "@goldstack/utils-log": "npm:0.3.44"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     utils-typescript-references: ./bin/utils-typescript-references
-  checksum: 10/23a3237f8737a9d4c9b6eef2313ff56660600561480a7738cf13d3345c29c53b5fb75671c5fc95ecf9c61eb3a9aa94c06ee991786f5372f2088d7df566f2d668
+  checksum: 10/7a6ded8a9c4238575c1ac21696242206f3a35b108144a8d7fdeb4e8ee92e3f34d78ba5fb6a5ca32ae289b38ab268993e4379743d6ce47d76058b064d40b3097f
   languageName: node
   linkType: hard
 
@@ -2999,106 +2999,106 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-arm64@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-darwin-arm64@npm:1.16.13"
+"@swc/core-darwin-arm64@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-darwin-arm64@npm:1.16.30"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-x64@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-darwin-x64@npm:1.16.13"
+"@swc/core-darwin-x64@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-darwin-x64@npm:1.16.30"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm-gnueabihf@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.13"
+"@swc/core-linux-arm-gnueabihf@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.30"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.13"
+"@swc/core-linux-arm64-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.30"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-musl@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-arm64-musl@npm:1.16.13"
+"@swc/core-linux-arm64-musl@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-arm64-musl@npm:1.16.30"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-linux-ppc64-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.13"
+"@swc/core-linux-ppc64-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.30"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-s390x-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.13"
+"@swc/core-linux-s390x-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.30"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-gnu@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-x64-gnu@npm:1.16.13"
+"@swc/core-linux-x64-gnu@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-x64-gnu@npm:1.16.30"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-musl@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-linux-x64-musl@npm:1.16.13"
+"@swc/core-linux-x64-musl@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-linux-x64-musl@npm:1.16.30"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-win32-arm64-msvc@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.13"
+"@swc/core-win32-arm64-msvc@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.30"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-win32-ia32-msvc@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.13"
+"@swc/core-win32-ia32-msvc@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.30"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@swc/core-win32-x64-msvc@npm:1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core-win32-x64-msvc@npm:1.16.13"
+"@swc/core-win32-x64-msvc@npm:1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core-win32-x64-msvc@npm:1.16.30"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core@npm:^1.16.13":
-  version: 1.16.13
-  resolution: "@swc/core@npm:1.16.13"
+"@swc/core@npm:^1.16.30":
+  version: 1.16.30
+  resolution: "@swc/core@npm:1.16.30"
   dependencies:
-    "@swc/core-darwin-arm64": "npm:1.16.13"
-    "@swc/core-darwin-x64": "npm:1.16.13"
-    "@swc/core-linux-arm-gnueabihf": "npm:1.16.13"
-    "@swc/core-linux-arm64-gnu": "npm:1.16.13"
-    "@swc/core-linux-arm64-musl": "npm:1.16.13"
-    "@swc/core-linux-ppc64-gnu": "npm:1.16.13"
-    "@swc/core-linux-s390x-gnu": "npm:1.16.13"
-    "@swc/core-linux-x64-gnu": "npm:1.16.13"
-    "@swc/core-linux-x64-musl": "npm:1.16.13"
-    "@swc/core-win32-arm64-msvc": "npm:1.16.13"
-    "@swc/core-win32-ia32-msvc": "npm:1.16.13"
-    "@swc/core-win32-x64-msvc": "npm:1.16.13"
+    "@swc/core-darwin-arm64": "npm:1.16.30"
+    "@swc/core-darwin-x64": "npm:1.16.30"
+    "@swc/core-linux-arm-gnueabihf": "npm:1.16.30"
+    "@swc/core-linux-arm64-gnu": "npm:1.16.30"
+    "@swc/core-linux-arm64-musl": "npm:1.16.30"
+    "@swc/core-linux-ppc64-gnu": "npm:1.16.30"
+    "@swc/core-linux-s390x-gnu": "npm:1.16.30"
+    "@swc/core-linux-x64-gnu": "npm:1.16.30"
+    "@swc/core-linux-x64-musl": "npm:1.16.30"
+    "@swc/core-win32-arm64-msvc": "npm:1.16.30"
+    "@swc/core-win32-ia32-msvc": "npm:1.16.30"
+    "@swc/core-win32-x64-msvc": "npm:1.16.30"
     "@swc/counter": "npm:^0.1.3"
     "@swc/types": "npm:^0.1.28"
   peerDependencies:
@@ -3131,7 +3131,7 @@ __metadata:
   peerDependenciesMeta:
     "@swc/helpers":
       optional: true
-  checksum: 10/f90e98685ffa43be9a49ea17b02482dab6f1455e0cb9aacbacae47b829cc9aaeaeaa70c23d32dd7a6d179e02890b6ad52ec78ce81ef5c14fa2025b6225066ae0
+  checksum: 10/89812068f25ab86904a1f385885f7e4ac2be169c01e12697dfa3f3e708db37a77b4bc142064b2b646b58569a40de73c4a94085a71e6c9afed76bac59a476699b
   languageName: node
   linkType: hard
 
@@ -3849,9 +3849,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app-nextjs-bootstrap-1@workspace:packages/app-nextjs-bootstrap-1"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.132"
-    "@goldstack/utils-sh": "npm:0.5.51"
-    "@swc/core": "npm:^1.16.13"
+    "@goldstack/template-nextjs": "npm:0.5.133"
+    "@goldstack/utils-sh": "npm:0.5.52"
+    "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^6.10.0"
@@ -5113,16 +5113,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"esbuild-ssr-css-modules-plugin@npm:0.1.37":
-  version: 0.1.37
-  resolution: "esbuild-ssr-css-modules-plugin@npm:0.1.37"
+"esbuild-ssr-css-modules-plugin@npm:0.1.38":
+  version: 0.1.38
+  resolution: "esbuild-ssr-css-modules-plugin@npm:0.1.38"
   dependencies:
-    node-css-require: "npm:0.4.35"
+    node-css-require: "npm:0.4.36"
     postcss-modules-sync: "npm:^1.0.0"
     sha256: "npm:^0.2.0"
   peerDependencies:
     esbuild: ^0.25.6
-  checksum: 10/9b9bc41945742d20d4e7122dbb5761d6bec793465064ea5fcf8ba95368ff338fef12c74dfd26a1719c85ee1aaaac98f47ec98a2cc7568d57a03780161f725749
+  checksum: 10/c6f7e6811b8c4d1be9000eecc600d467697de463f69cd30832ec339cb2bf5c863a6d60717db254674ba52d77b1d67e802a9e9420f7396532e209053b419274af
   languageName: node
   linkType: hard
 
@@ -7503,15 +7503,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-css-require@npm:0.4.35":
-  version: 0.4.35
-  resolution: "node-css-require@npm:0.4.35"
+"node-css-require@npm:0.4.36":
+  version: 0.4.36
+  resolution: "node-css-require@npm:0.4.36"
   dependencies:
     pirates: "npm:^4.0.5"
     postcss: "npm:^8.5.28"
     postcss-modules: "npm:^5.0.0"
     postcss-modules-sync: "npm:^1.0.0"
-  checksum: 10/4f951e062d49a7349d75e0c53e308318e9bbd01d648964095c7d64f0fd6027e0b8d4cddfc471b0a2507a11fab9e867211a69ce9f8ebb83f8fec425597482ec4f
+  checksum: 10/d80a5fe971b88c760e6c7afac7982d62ce4c90f732426abdb3ba1acce9e3215d038ff1316131927c7441aaeaf80e5ecab9c86134f063d37bcb599e3082afcf91
   languageName: node
   linkType: hard
 
@@ -8204,8 +8204,8 @@ __metadata:
   resolution: "project-nextjsbootstrap1@workspace:."
   dependencies:
     "@biomejs/biome": "npm:2.3.5"
-    "@goldstack/nodemonx": "npm:0.4.53"
-    "@goldstack/utils-typescript-references": "npm:0.3.39"
+    "@goldstack/nodemonx": "npm:0.4.54"
+    "@goldstack/utils-typescript-references": "npm:0.3.40"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^25.0.3"
     markdown-magic: "npm:^4.11.0"
