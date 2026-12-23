@@ -1410,13 +1410,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-nextjs@npm:0.5.135":
-  version: 0.5.135
-  resolution: "@goldstack/template-nextjs@npm:0.5.135"
+"@goldstack/template-nextjs@npm:0.5.136":
+  version: 0.5.136
+  resolution: "@goldstack/template-nextjs@npm:0.5.136"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-static-website-aws": "npm:0.5.119"
+    "@goldstack/template-static-website-aws": "npm:0.5.120"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
@@ -1426,7 +1426,7 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     esbuild: "npm:^0.25.6"
     glob: "npm:^14.0.8"
     source-map-support: "npm:^0.5.21"
@@ -1434,13 +1434,13 @@ __metadata:
   bin:
     template: ./bin/template
     template-nextjs: ./bin/template
-  checksum: 10/15a71bd3c6e5fce14835bf0ffa9630e28f89f6f73e7cee5a2367494669391e7c231470d4e1a14a0bcbb73295cf6d51755c4ef24a6f06c3e09d6575c464b008d4
+  checksum: 10/9038c8af84ad0f13b8555b980b93596897f04d307fa1df5f97cfab1642859441dc2c405d8093e657f8d2810d6f56fed1e0ec9b4641f365cb901d3b6f752ca767
   languageName: node
   linkType: hard
 
-"@goldstack/template-static-website-aws@npm:0.5.119":
-  version: 0.5.119
-  resolution: "@goldstack/template-static-website-aws@npm:0.5.119"
+"@goldstack/template-static-website-aws@npm:0.5.120":
+  version: 0.5.120
+  resolution: "@goldstack/template-static-website-aws@npm:0.5.120"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1453,14 +1453,14 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-static-website-aws: ./bin/template
-  checksum: 10/d8fb7b2c5df5c3911d2ac520ab0d79c07502b80199176bcd997f65e378d3295b7291d051c4d4548141d71a1173dc0e076fc8aa130221427a0f61b0aa68248926
+  checksum: 10/79ce7e0fd8d7f49357ebcaffe30dfe937c42d691a443ed99fa4cb1fe0ddf21f450fedeba85eb12a38eb0c00f937b641302eb3f0c47030bf40798f258b09705ec
   languageName: node
   linkType: hard
 
@@ -1581,9 +1581,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1594,14 +1594,14 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1613,7 +1613,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -3797,7 +3797,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app-nextjs-bootstrap-1@workspace:packages/app-nextjs-bootstrap-1"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.135"
+    "@goldstack/template-nextjs": "npm:0.5.136"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"

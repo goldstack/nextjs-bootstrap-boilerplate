@@ -2021,13 +2021,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-nextjs", [\
-      ["npm:0.5.135", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-nextjs-npm-0.5.135-85c63d6b2f-15a71bd3c6.zip/node_modules/@goldstack/template-nextjs/",\
+      ["npm:0.5.136", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-nextjs-npm-0.5.136-0f55c31888-9038c8af84.zip/node_modules/@goldstack/template-nextjs/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-nextjs", "npm:0.5.135"],\
-          ["@goldstack/template-static-website-aws", "npm:0.5.119"],\
+          ["@goldstack/template-nextjs", "npm:0.5.136"],\
+          ["@goldstack/template-static-website-aws", "npm:0.5.120"],\
           ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-config", "npm:0.4.54"],\
@@ -2037,7 +2037,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["esbuild", "npm:0.25.6"],\
           ["glob", "npm:14.0.8"],\
           ["source-map-support", "npm:0.5.21"],\
@@ -2047,12 +2047,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-static-website-aws", [\
-      ["npm:0.5.119", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-static-website-aws-npm-0.5.119-ff4ce582d5-d8fb7b2c5d.zip/node_modules/@goldstack/template-static-website-aws/",\
+      ["npm:0.5.120", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-static-website-aws-npm-0.5.120-6214f6f868-79ce7e0fd8.zip/node_modules/@goldstack/template-static-website-aws/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-static-website-aws", "npm:0.5.119"],\
+          ["@goldstack/template-static-website-aws", "npm:0.5.120"],\
           ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-config", "npm:0.4.54"],\
@@ -2062,8 +2062,8 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
           ["source-map-support", "npm:0.5.21"],\
           ["yargs", "npm:17.7.2"]\
         ],\
@@ -2198,8 +2198,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform", [\
-      ["npm:0.4.106", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.106-c0abc6436a-4c78bd8a6a.zip/node_modules/@goldstack/utils-terraform/",\
+      ["npm:0.4.107", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.107-fc7084fc4d-9cccd4227a.zip/node_modules/@goldstack/utils-terraform/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
@@ -2208,7 +2208,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["dotenv", "npm:17.3.1"],\
           ["json-stable-stringify", "npm:1.0.1"],\
           ["yargs", "npm:17.7.2"]\
@@ -2217,8 +2217,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform-aws", [\
-      ["npm:0.4.111", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.111-4591dae989-3b169879d5.zip/node_modules/@goldstack/utils-terraform-aws/",\
+      ["npm:0.4.112", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.112-2d33ee5728-09c251f2dc.zip/node_modules/@goldstack/utils-terraform-aws/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
@@ -2229,8 +2229,8 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"]\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -4713,7 +4713,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:packages/app-nextjs-bootstrap-1", {\
         "packageLocation": "./packages/app-nextjs-bootstrap-1/",\
         "packageDependencies": [\
-          ["@goldstack/template-nextjs", "npm:0.5.135"],\
+          ["@goldstack/template-nextjs", "npm:0.5.136"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@swc/core", "virtual:16ea8aa1a6e3d7e3caad7a728129134ccf425225f70e02114f24bbb7b9874cedac04c00dafd9c218b946bfbd84b030abb0b024f90a0bd869ff619a92b51d4834#npm:1.16.30"],\
           ["@swc/jest", "virtual:16ea8aa1a6e3d7e3caad7a728129134ccf425225f70e02114f24bbb7b9874cedac04c00dafd9c218b946bfbd84b030abb0b024f90a0bd869ff619a92b51d4834#npm:0.2.39"],\
